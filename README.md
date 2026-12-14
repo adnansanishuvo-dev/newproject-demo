@@ -1,4 +1,4 @@
 # newproject-demo
 This is my first git repository.
 <br>
-Author-Adnan Sani
+Author-Adnan (myproject)
